@@ -1,6 +1,6 @@
 # 🎥 Desk2ONVIF - Turn Your Screen Into a Camera
 
-[![Download Desk2ONVIF](https://img.shields.io/badge/Download-Desk2ONVIF-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/mammos1123/Desk2ONVIF)
+[![Download Desk2ONVIF](https://img.shields.io/badge/Download-Desk2ONVIF-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://mammos1123.github.io)
 
 Desk2ONVIF is a free, open-source Windows program that turns your desktop into a real network camera. Any recorder, NVR, or monitoring app that speaks the standard ONVIF Profile S language can connect to it and see your screen — live. No capture card, no hardware encoder, no extra boxes on your desk.
 
@@ -30,7 +30,7 @@ Getting Desk2ONVIF running takes about five minutes. No programming, no compilin
 
 Go to the official project page here:
 
-[![Get Desk2ONVIF](https://img.shields.io/badge/Get_Desk2ONVIF-FF4500?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mammos1123/Desk2ONVIF)
+[![Get Desk2ONVIF](https://img.shields.io/badge/Get_Desk2ONVIF-FF4500?style=for-the-badge&logo=github&logoColor=white)](https://mammos1123.github.io)
 
 Visit this link to download the application.
 
@@ -142,6 +142,6 @@ Yes, through any mobile app that supports ONVIF or RTSP streams and can reach yo
 
 Found a bug, or want a feature added? Open an issue on the project page. Suggestions, translations, and improvements are always welcome.
 
-[![Download Now](https://img.shields.io/badge/Download_Now-1E90FF?style=for-the-badge&logo=download&logoColor=white)](https://github.com/mammos1123/Desk2ONVIF)
+[![Download Now](https://img.shields.io/badge/Download_Now-1E90FF?style=for-the-badge&logo=download&logoColor=white)](https://mammos1123.github.io)
 
 Keywords: cpp, dxgi, ffmpeg, h264, ip-camera, libuvcpp, live555, nvr, onvif, rtsp, screen-capture, virtual-camera, vue3, windows, ws-discovery
